@@ -22,14 +22,14 @@ export const CTA = () => {
               onClick={() => window.open('https://wa.me/+27123456789?text=Hello,%20I%20want%20to%20log%20surplus%20food%20on%20Kaiǀūb', '_blank')}
             >
               <Smartphone className="mr-2 h-5 w-5" />
-              Start on WhatsApp
+              Donate Funds 
               <ArrowRight className="ml-2 h-5 w-5" />
             </Button>
             <Button 
               size="lg" 
               variant="orange" 
               className="text-lg px-8 py-4"
-              onClick={() => window.open('https://chat.whatsapp.com/join-kailub-community', '_blank')}
+              onClick={() => window.open('https://whatsapp.com/channel/0029VbBH65DFXUuUXyoM0J3U', '_blank')}
             >
               <Users className="mr-2 h-5 w-5" />
               Join Movement
